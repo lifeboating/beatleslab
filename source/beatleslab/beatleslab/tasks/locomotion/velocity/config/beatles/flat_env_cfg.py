@@ -263,7 +263,8 @@ class TerminationsCfg:
 class CurriculumCfg:
     """Curriculum terms for the MDP."""
 
-    # terrain_levels = CurrTerm(func=mdp.terrain_levels_vel)
+    # Enabled by Arm-Rough (and similar); flat arm walk leaves this None.
+    terrain_levels = None
 
 
 ##
